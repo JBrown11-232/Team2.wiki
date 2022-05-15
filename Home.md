@@ -11,7 +11,7 @@ The objects created as instances of PizzaDBEntity represent data stored in the d
 This is the main program for this application, it is the class that runs the program. It creates the database, menu bar, and stage. For cleaner code, instead of having all the scenes in one program, they were put into their classes. DuesPizzaApplication takes those classes and adds them to the primary stage to display them.
 
 ## Help
-This class creates the help scene, which stores the purpose and instructions of the program. 
+This class creates the help scene, which stores the purpose of the program and how to order a pizza. 
 
 ## InsertCustomerScene
 This scene creates the customer ID needed to order a pizza. It requires the user's name, address, and phone number to be entered for it to give a customer ID. 
