@@ -6,3 +6,15 @@ The PizzaDBManager provides (static) methods for interacting with the database f
 
 ## PizzaDBEntity
 The objects created as instances of PizzaDBEntity represent data stored in the database. This abstraction makes handling the data much simpler and concise. One thing to note is that PizzaDBEntity objects do not reflect the info in the database at all times; instead it reflects the info in the database at the time the data was accessed. EX: If I retrieve a pizza from the database as a Pizza object and then update that pizza in the database, the Pizza object will see no change and will still hold its former information.
+
+## DuesPizzaApplication
+This is the main program for this application, it is the class that runs the program. It creates the database, menu bar, and stage. For cleaner code, instead of having all the scenes in one program, they were put into their classes. DuesPizzaApplication takes those classes and adds them to the primary stage to display them.
+
+## Help
+This class creates the help scene, which stores the purpose and instructions of the program. 
+
+## InsertCustomerScene
+This scene creates the customer ID needed to order a pizza. It requires the user's name, address, and phone number to be entered for it to give a customer ID. 
+
+## InsertPizzaScene
+This scene is where the pizzas are ordered, it takes a customer ID, the pizzas size, crust, sauce, and toppings. Customer ID is pre-loaded if the user created a customer ID, or it can be manually entered. The customer ID, size, crust, and sauce are all mandatory but toppings are optional and multiple can be selected.
