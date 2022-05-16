@@ -18,3 +18,6 @@ This scene creates the customer ID needed to order a pizza. It requires the user
 
 ## InsertPizzaScene
 This scene is where the pizzas are ordered, it takes a customer ID, the pizzas size, crust, sauce, and toppings. Customer ID is pre-loaded if the user created a customer ID, or it can be manually entered. The customer ID, size, crust, and sauce are all mandatory but toppings are optional and multiple can be selected.
+
+## FinalCost
+This scene is where the customers CID, name, and total cost are shown in a list. When clicked, they provide all the orders of the customer with all the information about the orders, including price.
